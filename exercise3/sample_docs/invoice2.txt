@@ -1,0 +1,19 @@
+BILL / RECEIPT
+
+Supplier: DevTools Pro LLC
+Ref: DTP-89012
+Issued: 2024-04-02
+
+Customer: TechCorp Solutions
+
+Items Purchased:
+1. JetBrains All Products Pack (10 seats) .............. $2,490.00
+2. GitHub Copilot Business (10 seats, annual) .......... $1,900.00
+3. Datadog APM (starter, monthly) ..................... $450.00
+
+Subtotal ............................................. $4,840.00
+Sales Tax (0%) .......................................     $0.00
+TOTAL ................................................ $4,840.00
+
+Immediate payment required upon receipt.
+Wire transfer or credit card accepted.

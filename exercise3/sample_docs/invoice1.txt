@@ -1,0 +1,22 @@
+INVOICE
+
+Vendor: Acme Cloud Services Inc.
+Invoice Number: INV-2024-0891
+Date: March 15, 2024
+Payment Terms: Net 30
+
+Bill To:
+TechCorp Solutions
+123 Main Street
+San Francisco, CA 94105
+
+Line Items:
+- Cloud hosting (standard tier), 3 months @ $299.00/month: $897.00
+- SSL certificate renewal (1 year): $89.00
+- Support package (business tier): $150.00
+
+Subtotal: $1,136.00
+Tax (8.5%): $96.56
+Total Due: $1,232.56
+
+Please remit payment within 30 days to avoid late fees.
